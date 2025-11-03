@@ -1,0 +1,208 @@
+/* Background color for the whole icon area */
+.bg-section {
+  background-color: lightblue;
+  /* You can change to any color you want */
+}
+
+/* Make the icons smaller and spaced */
+.social-icon {
+  width: 60px;
+  margin-left: 10px;
+  border-radius: 10px;
+  /* Optional: makes icons slightly rounded */
+}
+
+.bg-section {
+  background-color: lightblue;
+  padding-top: 5px;
+  /* reduce top space */
+  padding-bottom: 5px;
+  /* reduce bottom space */
+}
+
+.img1 img {
+  background-image: url(IMAGESA/pexels-edmond-dantes-4347368.jpg);
+  width: 100%;
+  height: 150px 150px;
+  border-radius: 10px;
+  object-fit: cover;
+
+}
+
+.piks img {
+  width: 18%;
+
+}
+
+.piks {
+  display: flex;
+  gap: 100px;
+  margin-left: 250px;
+  border-radius: 10px;
+  padding-right: 200px;
+
+
+}
+
+.piks img {
+  border-radius: 80px;
+  width: 250px;
+  justify-content: center;
+  gap: 50px;
+  box-sizing: border-box;
+
+  margin: 30px auto;
+
+
+
+}
+
+.cover button {
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+.sawa {
+  font-size: larger;
+}
+
+.mwenda img p {
+  display: flex;
+}
+
+.two {
+  justify-content: center;
+  text-align: center;
+  background-color: lightgrey;
+
+}
+
+.two input {
+  width: 70%;
+}
+
+.cover h1 {
+  justify-content: center;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.cover p {
+  justify-content: center;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.cover button {
+  justify-content: center;
+  margin-left: 44%;
+  color: white;
+  background-color: lightseagreen;
+  width: 15%;
+}
+
+.cover input {
+  justify-content: center;
+  margin-left: 43%;
+  margin-top: 30px;
+}
+
+.nya button {
+  justify-content: center;
+  text-align: center;
+  color: white;
+  background-color: darkcyan;
+  font-size: larger;
+  margin-left: 40%;
+  margin-top: 7%;
+  width: 25%;
+
+}
+
+.five {
+  text-align: center;
+  margin-top: 5%;
+}
+
+.navbar {
+  background-color: rgb(39, 1, 1);
+  color: white;
+  padding: 40px auto;
+}
+.navbar a{
+  text-decoration: none;
+  font-size: 15px;
+  font-family: inherit;
+  transform: translateY(-2);
+}
+.footer{
+  background-color:darkcyan;
+  color: rgb(39, 1, 1);
+  text-align: center;
+  font-size: small;
+  line-height: 1.5em;
+  padding: 40px auto;
+}
+.munange{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.beauty{
+  margin-left: 10%;
+  margin-bottom: 20%;
+  height: 10px;
+}
+.lover{
+  margin-left: 40%;
+  margin-top: 1%;
+  margin-bottom: 2%;
+
+}
+.lover input{
+  width: 70%;
+  height: 50px;
+}
+.beauty img{
+  height: 200px;
+}
+.five p{
+  margin-bottom: 3%;
+}
+.button{
+  margin-top: 10%;
+  margin-left: 20px;
+  margin-right: 30%;
+}
+.mwenda{
+  text-align: center;
+}
+.dudu{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 5%;
+}
+.end{
+  margin-right: 30%;
+  margin-bottom: 3%;
+
+}
+.stat img{
+  width: 100%;
+}
+form input{
+  color: lightseagreen;
+  box-shadow: green;
+  
+}
+.you img{
+  width: 70%;
+  margin-left: 17%;
+}
+.nya button{
+  margin-bottom: 10%;
+}
+.taano{
+  text-align: center;
+  justify-content: center;
+  margin-left: 50%;
+}
